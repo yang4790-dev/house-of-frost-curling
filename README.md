@@ -1,7 +1,7 @@
-![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![rank](https://make.fun/badge/best-curling-game-20261228-2125/yang4790-dev/house-of-frost-curling/rank.svg)
-![reward](https://make.fun/badge/best-curling-game-20261228-2125/yang4790-dev/house-of-frost-curling/reward.svg)
-Bounty: https://make.fun/bounty/best-curling-game-20261228-2125
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/yang4790-dev/house-of-frost-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/yang4790-dev/house-of-frost-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[Bounty page](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 # House of Frost — Aurora Curling
 
