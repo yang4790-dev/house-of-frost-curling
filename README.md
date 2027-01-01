@@ -1,3 +1,8 @@
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/yang4790-dev/house-of-frost-curling/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/yang4790-dev/house-of-frost-curling/reward.svg)
+Bounty: https://make.fun/bounty/best-curling-game-20261228-2125
+
 # House of Frost — Aurora Curling
 
 An original top-down curling game built for the make.fun bounty
